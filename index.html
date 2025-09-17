@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Michael Jordan — Breve blog</title>
+  <style>
+    :root{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    body{margin:0;padding:0;background:#0f1724;color:#e6eef8;line-height:1.5}
+    .container{max-width:900px;margin:36px auto;padding:24px;background:#0b1220;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+    header{display:flex;gap:16px;align-items:center}
+    header h1{margin:0;font-size:28px}
+    p.lead{opacity:0.9}
+    .media-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+    img.responsive{width:100%;height:auto;border-radius:8px;display:block;object-fit:cover;loading:lazy}
+    footer{margin-top:20px;font-size:13px;color:#9fb0d1}
+    @media(max-width:700px){.media-grid{grid-template-columns:1fr}} 
+    .caption{font-size:13px;color:#9fb0d1;margin-top:6px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Michael Jordan</h1>
+        <div class="caption">Leyenda del baloncesto — Una breve entrada de blog con imágenes icónicas</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Breve historia</h2>
+      <p class="lead">Michael Jeffrey Jordan (n. 1963) es considerado por muchos como el mejor jugador de baloncesto de la historia. Alcanzó fama mundial con los Chicago Bulls durante los años 80 y 90, obteniendo seis campeonatos de la NBA y múltiples premios individuales. Fuera de la cancha, revolucionó la cultura sneaker con la marca Air Jordan y protagonizó documentales y películas que consolidaron su figura global.</p>
+      <p>Este blog incluye dos imágenes icónicas.</p>
+    </section>
+
+    <section>
+      <h2>Imágenes icónicas</h2>
+      <div class="media-grid">
+        <div>
+          <picture>
+            <source srcset="https://upload.wikimedia.org/wikipedia/commons/7/70/Jordan_by_Lipofsky_16577.jpg?width=480" media="(max-width:600px)">
+            <img class="responsive" src="https://upload.wikimedia.org/wikipedia/commons/7/70/Jordan_by_Lipofsky_16577.jpg" alt="Michael Jordan - Free throw line dunk (1988)" width="600" height="800" />
+          </picture>
+          <div class="caption">Icono: Free-throw line dunk (1988).</div>
+        </div>
+        <div>
+          <picture>
+            <source srcset="https://upload.wikimedia.org/wikipedia/commons/2/25/Michael_Jordan_1997.jpg?width=480" media="(max-width:600px)">
+            <img class="responsive" src="https://upload.wikimedia.org/wikipedia/commons/2/25/Michael_Jordan_1997.jpg" alt="Michael Jordan - Flu Game (1997)" width="600" height="800" />
+          </picture>
+          <div class="caption">Icono: Flu Game (1997).</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>Créditos: imágenes de Wikimedia Commons. Textos basados en resúmenes públicos sobre la carrera de Michael Jordan.</div>
+    </footer>
+  </div>
+</body>
+</html>
